@@ -1,8 +1,9 @@
 name: Build and Deploy Blog
 
+# Auto-deploy disabled 2026-12-30. The blog was taken offline on purpose.
+# To republish: restore the push trigger below, or run this workflow manually.
 on:
-  push:
-    branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: write
